@@ -7,7 +7,7 @@ Open `index.html` in a browser, or run `python3 -m http.server` in this folder.
 
 ## To confirm before launch
 Placeholders are marked with `data-confirm` in `index.html`:
-- Email, phone and office location (Contact section)
+- Email and office location (phone set to (484) 636-6268) (Contact section)
 - Contact form inbox: set `FORM_ENDPOINT` in the script at the bottom of `index.html` (e.g. a FormSubmit or Formspree URL)
 - Service list, technology list and wording
 - Logo (`assets/logo-mark.svg` is a placeholder "D" mark)
